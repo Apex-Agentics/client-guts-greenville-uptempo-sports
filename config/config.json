@@ -1,41 +1,102 @@
 {
   "client": {
-    "name": "Apex Demo Co",
-    "slug": "apex-demo",
+    "name": "GUTS - Greenville UpTempo Sports",
+    "slug": "guts-greenville-uptempo-sports",
     "tier": 1,
     "package": "Full Site",
-    "phone": "+1 (555) 012-3456",
-    "address": "123 Automation Ave",
-    "city": "Austin",
-    "state": "TX"
+    "phone": "435-453-6454",
+    "address": "123 Field St",
+    "city": "Greenville",
+    "state": "SC"
   },
   "brand": {
-    "logo_url": "https://placehold.co/160x40/1a1a2e/ffffff?text=ApexDemo",
-    "primary_color": "#4F46E5",
-    "secondary_color": "#06B6D4",
+    "logo_url": null,
+    "primary_color": "#000000",
+    "secondary_color": "#008000",
     "font_heading": "Inter",
     "font_body": "Inter"
   },
   "seo": {
-    "title": "Apex Demo Co — Modern Solutions for Growing Businesses",
-    "description": "Apex Demo Co helps small and mid-sized businesses scale with cutting-edge automation, consulting, and web solutions."
+    "title": "GUTS - Greenville UpTempo Sports | Running Apparel & Gear in Greenville, SC",
+    "description": "GUTS is Greenville's homegrown running apparel brand. Shop the Waterfall Series, RUN GVL collection, GRIDRUN shorts, and custom performance gear built for the streets and trails of the Running Capital of the South."
   },
-  "pages": ["home", "services", "about", "contact", "pricing", "faq"],
+  "pages": [
+    "home",
+    "services",
+    "about",
+    "contact",
+    "pricing",
+    "faq"
+  ],
   "nav_links": [
-    { "label": "Home",     "href": "/" },
-    { "label": "Services", "href": "/services" },
-    { "label": "About",    "href": "/about" },
-    { "label": "Contact",  "href": "/contact" },
-    { "label": "Pricing",  "href": "/pricing" },
-    { "label": "FAQ",      "href": "/faq" }
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Collections",
+      "href": "/services"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "label": "FAQ",
+      "href": "/faq"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
   ],
   "components": {
-    "home":     ["NavBar", "HeroSection", "ServiceGrid", "TestimonialCarousel", "PricingTable", "FAQAccordion", "CTABanner", "Footer"],
-    "services": ["NavBar", "ServiceGrid", "PricingTable", "CTABanner", "Footer"],
-    "about":    ["NavBar", "TeamSection", "CTABanner", "Footer"],
-    "contact":  ["NavBar", "ContactForm", "GoogleMapEmbed", "Footer"],
-    "pricing":  ["NavBar", "PricingTable", "FAQAccordion", "CTABanner", "Footer"],
-    "faq":      ["NavBar", "FAQAccordion", "CTABanner", "Footer"]
+    "home": [
+      "NavBar",
+      "HeroSection",
+      "ServiceGrid",
+      "TestimonialCarousel",
+      "PricingTable",
+      "FAQAccordion",
+      "CTABanner",
+      "Footer"
+    ],
+    "services": [
+      "NavBar",
+      "ServiceGrid",
+      "PricingTable",
+      "CTABanner",
+      "Footer"
+    ],
+    "about": [
+      "NavBar",
+      "TeamSection",
+      "CTABanner",
+      "Footer"
+    ],
+    "contact": [
+      "NavBar",
+      "ContactForm",
+      "GoogleMapEmbed",
+      "Footer"
+    ],
+    "pricing": [
+      "NavBar",
+      "PricingTable",
+      "FAQAccordion",
+      "CTABanner",
+      "Footer"
+    ],
+    "faq": [
+      "NavBar",
+      "FAQAccordion",
+      "CTABanner",
+      "Footer"
+    ]
   },
   "webhooks": {
     "contact_form": null,
@@ -45,183 +106,183 @@
     "payment_url": null
   },
   "lead_magnet": {
-    "headline": "Get Our Free Automation Checklist",
-    "button_text": "Send It to Me",
     "webhook_url": null,
+    "headline": "Get 10% Off Your First GUTS Order",
+    "button_text": "Claim My Discount",
     "asset_url": null
   },
   "review_request": {
     "google_review_url": null,
     "webhook_url": null,
-    "prompt_text": "Enjoying our service? Leave us a review."
+    "prompt_text": "Loving your GUTS gear? Leave us a quick review and help fellow Greenville runners find us — it means the world to our crew."
   },
   "map_embed_url": null,
   "services": [
     {
+      "icon": "Rocket",
+      "title": "Waterfall Series",
+      "description": "Designed for runners whose flow never stops — the Waterfall Series moves with you from trail miles to street rhythm. Ultra-soft fabrics, clean silhouettes, and cuts built for Greenville's mixed terrain."
+    },
+    {
       "icon": "Zap",
-      "title": "AI Process Automation",
-      "description": "Eliminate repetitive manual work with intelligent automation workflows that integrate with your existing tools."
+      "title": "RUN GVL Collection",
+      "description": "RUN GVL is a shared identity for everyone who laces up and moves Greenville forward. This collection celebrates the streets, bridges, and trails that connect our running community — gear that belongs to all of us."
+    },
+    {
+      "icon": "Shield",
+      "title": "GUTS Elite Reserve Race Line",
+      "description": "Launching Spring 2026, the Elite Reserve Race Line is built for runners who show up to the starting line ready. Ultra-light race-day fabrics and stripped-down design for pure speed — limited quantities, uncompromising standards."
+    },
+    {
+      "icon": "Settings",
+      "title": "Custom Performance Apparel",
+      "description": "GUTS creates custom performance apparel for running clubs, companies, and teams across the Upstate. From design to production, we build high-quality pieces that represent your community on the run and beyond."
     },
     {
       "icon": "Globe",
-      "title": "Custom Web Development",
-      "description": "Performant, config-driven websites and web apps built on Next.js — from landing pages to full dashboards."
+      "title": "GUTSPEED Cycling Shield",
+      "description": "Ventilated, polarized, and locked in for the ride. The GUTSPEED Cycling Shield features laser-cut brow vents for superior airflow and polarized optics that cut glare on every road and trail."
     },
     {
       "icon": "BarChart3",
-      "title": "Data & Analytics",
-      "description": "Turn raw business data into actionable insights with automated reporting pipelines and live dashboards."
-    },
-    {
-      "icon": "MessageSquare",
-      "title": "CRM & Intake Automation",
-      "description": "Connect your contact forms, CRM, and email into a single automated intake pipeline so no lead falls through."
-    },
-    {
-      "icon": "FileText",
-      "title": "Document Processing",
-      "description": "OCR-powered extraction and structured output from PDFs, invoices, medical records, and more."
-    },
-    {
-      "icon": "Headphones",
-      "title": "Chief AI Officer Consulting",
-      "description": "Strategic AI roadmapping and implementation guidance for SMBs ready to operationalize artificial intelligence."
+      "title": "GUTS Flagship Pieces",
+      "description": "From the WATERFALL Boxy Tee and VAPORFALL Long Sleeve to the GRIDRUN Shorts and THE 864, our core lineup is stocked at Run In - Greenville on E Washington St so you can try before you buy."
     }
   ],
   "testimonials": [
     {
-      "quote": "Apex Demo Co cut our intake processing time by 80%. What used to take our team half a day now runs automatically overnight.",
-      "name": "Sarah Mitchell",
-      "company": "Northgate Legal Group",
+      "name": "Marcus T.",
+      "company": "Greenville Track Club",
+      "quote": "The GRIDRUN Shorts are the only shorts I race in now. Light enough to forget you're wearing them, tough enough for back-to-back long run weekends. GUTS gets what Greenville runners actually need.",
       "rating": 5
     },
     {
-      "quote": "The custom dashboard they built gives me a real-time view of every KPI I care about. I finally feel in control of my data.",
-      "name": "James Okafor",
-      "company": "Okafor Construction LLC",
+      "name": "Priya S.",
+      "company": "RUN GVL Community",
+      "quote": "I picked up the WATERFALL Boxy Tee at Run In and wore it on my next group run. Three people stopped me to ask where I got it. There's a pride in wearing GUTS that you don't get from the big brands.",
       "rating": 5
     },
     {
-      "quote": "Their AI consulting engagement was worth every penny. We had a clear automation roadmap within two weeks.",
-      "name": "Dr. Priya Nair",
-      "company": "Nair Medical Associates",
-      "rating": 4
+      "name": "Daniel R.",
+      "company": "Upstate Running Co.",
+      "quote": "We ordered custom GUTS gear for our club and the whole process was smooth from first email to delivery. The quality is legit — these pieces perform on race day and look sharp at the finish line party.",
+      "rating": 5
+    },
+    {
+      "name": "Jess W.",
+      "company": "Independent Runner",
+      "quote": "The VAPORFALL Long Sleeve handled a full winter training block without pilling or losing its shape. GUTS clearly tests this stuff in real conditions, not just a lab.",
+      "rating": 5
     }
   ],
   "team": [
     {
-      "photo_url": "https://i.pravatar.cc/300?img=11",
-      "name": "Michael Hartwell",
-      "title": "Founder & Chief AI Officer",
-      "bio": "10+ years building automation systems for SMBs. Obsessed with eliminating the manual work that drains great teams."
+      "name": "The Mayor",
+      "title": "Community Leader & Brand Ambassador",
+      "bio": "Known across Greenville's running scene simply as The Mayor, his leadership is steady and authentic. He shows up again and again — on early morning miles, at race start lines, and wherever the running community needs someone to hold it together.",
+      "photo_url": "https://picsum.photos/seed/guts-greenville-uptempo-sports-the-mayor/400/400"
     },
     {
-      "photo_url": "https://i.pravatar.cc/300?img=47",
-      "name": "Elena Vasquez",
-      "title": "Lead Engineer",
-      "bio": "Full-stack developer specializing in Next.js, Python, and cloud-native integrations. She turns complex specs into clean code."
+      "name": "The Captain",
+      "title": "Pace Setter & Community Anchor",
+      "bio": "They call him the Captain not because he asks for it, but because his actions earn it every single run. He gives encouragement like it's fuel — and somehow there's always enough to go around for every runner in the pack.",
+      "photo_url": "https://picsum.photos/seed/guts-greenville-uptempo-sports-the-captain/400/400"
     },
     {
-      "photo_url": null,
-      "name": "David Park",
-      "title": "Automation Architect",
-      "bio": "N8N power user and API integration specialist. If two SaaS tools need to talk, David makes it happen."
+      "name": "Nick",
+      "title": "Founder & Creative Director",
+      "bio": "Nick built GUTS around one idea: Greenville's running community deserves gear that reflects who they actually are. From designing the Waterfall Series to fielding custom orders, he's the engine behind every collection GUTS puts on the streets.",
+      "photo_url": "https://picsum.photos/seed/guts-greenville-uptempo-sports-nick/400/400"
     }
   ],
   "pricing": [
     {
-      "name": "Starter",
-      "price": "$997",
+      "name": "Starter Kit",
+      "price": "$35",
       "billing_period": "one-time",
       "features": [
-        "Single automation workflow",
-        "Up to 3 tool integrations",
-        "1 round of revisions",
-        "30-day email support"
+        "1 GUTS signature piece (THE 864 or Boxy Tee)",
+        "RUN GVL community access",
+        "Available at Run In - Greenville",
+        "Free shipping on orders over $75"
       ],
-      "cta_text": "Get Started",
-      "cta_url": "/contact",
-      "is_featured": false
+      "is_featured": false,
+      "cta_text": "Shop Starter Picks",
+      "cta_url": "/contact"
     },
     {
-      "name": "Growth",
-      "price": "$2,497",
+      "name": "Core Runner Bundle",
+      "price": "$95",
       "billing_period": "one-time",
       "features": [
-        "Up to 5 automation workflows",
-        "Unlimited tool integrations",
-        "Custom web dashboard",
-        "3 rounds of revisions",
-        "90-day priority support"
+        "WATERFALL Boxy Tee + GRIDRUN Shorts",
+        "Choice of men's or women's cut",
+        "Priority access to new drops",
+        "Free shipping included"
       ],
-      "cta_text": "Most Popular",
-      "cta_url": "/contact",
-      "is_featured": true
+      "is_featured": true,
+      "cta_text": "Build My Bundle",
+      "cta_url": "/contact"
     },
     {
-      "name": "Enterprise",
-      "price": "Custom",
-      "billing_period": "",
+      "name": "Elite Reserve Pre-Order",
+      "price": "$150",
+      "billing_period": "one-time",
       "features": [
-        "Unlimited workflows",
-        "Dedicated engineer",
-        "SLA-backed support",
-        "Quarterly strategy sessions",
-        "White-glove onboarding"
+        "Early access to Spring 2026 Elite Reserve Race Line",
+        "Ultra-light race-day fabric construction",
+        "Limited production run — guaranteed allocation",
+        "GUTS Elite community recognition"
       ],
-      "cta_text": "Book a Call",
-      "cta_url": "/contact",
-      "is_featured": false
+      "is_featured": false,
+      "cta_text": "Reserve My Spot",
+      "cta_url": "/contact"
     }
   ],
   "faq": [
     {
-      "question": "How long does a typical automation project take?",
-      "answer": "Most Starter projects are delivered within 5–7 business days. Growth projects typically run 2–4 weeks depending on integration complexity and feedback cycles."
+      "question": "Where can I try on GUTS gear in person before buying?",
+      "answer": "You can find GUTS gear at Run In - Greenville, located at 1301 E Washington St, Greenville, SC 29607. Try on the Waterfall Series, GRIDRUN Shorts, and other core pieces before you commit."
     },
     {
-      "question": "Do I need to be technical to work with you?",
-      "answer": "Not at all. We handle everything technical and document all workflows in plain language so your team can understand and maintain them."
+      "question": "How do I place an order for custom team or club apparel?",
+      "answer": "Reach out directly to nick@gutsports.com with your club name, approximate quantity, and any design ideas you have. GUTS handles everything from design to production for running clubs, companies, and teams across the Upstate."
     },
     {
-      "question": "What tools do you integrate with?",
-      "answer": "We integrate with virtually any tool that has an API or webhook — including HubSpot, Salesforce, Slack, Google Workspace, QuickBooks, and hundreds more via N8N."
+      "question": "When will the GUTS Elite Reserve Race Line be available?",
+      "answer": "The Elite Reserve Race Line is launching Spring 2026. It's a limited run of ultra-light, race-day performance gear with stripped-down design built for pure speed. Pre-order your allocation now to guarantee your spot."
     },
     {
-      "question": "What happens if something breaks after delivery?",
-      "answer": "All packages include post-delivery support. Growth and Enterprise clients receive priority response within 4 business hours."
+      "question": "What makes GUTS different from other running apparel brands?",
+      "answer": "GUTS is built in Greenville for Greenville runners. Every collection — from the Waterfall Series to RUN GVL — is rooted in the specific streets, trails, and bridges of this city. This isn't generic athletic wear; it's gear with a zip code."
     },
     {
-      "question": "Can you build on top of automations we already have?",
-      "answer": "Yes. We frequently audit and extend existing N8N, Zapier, or Make.com workflows rather than rebuilding from scratch — preserving your investment."
+      "question": "Do GUTS products ship nationwide or only locally?",
+      "answer": "GUTS ships nationwide through gutsports.com. Free shipping is available on qualifying orders. For local pickup and try-on, head to Run In - Greenville on E Washington St."
     }
   ],
   "content": {
     "hero": {
-      "headline": "Automate the Routine. Focus on What Matters.",
-      "subheadline": "Apex Demo Co delivers AI-powered automations and custom web solutions that eliminate manual work and accelerate your growth.",
-      "cta_text": "Get Started Today",
-      "cta_href": "/contact",
-      "background_image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80"
+      "headline": "Greenville's Own Running Apparel Brand",
+      "subheadline": "From the Waterfall Series to custom club gear — GUTS makes performance apparel rooted in Greenville's streets, trails, and running community. This is the Running Capital of the South.",
+      "cta_text": "Shop the Collections",
+      "cta_href": "/services",
+      "background_image_url": "https://picsum.photos/seed/guts-greenville-uptempo-sports-hero/1600/900"
     },
     "cta_banner": {
-      "headline": "Ready to Eliminate Manual Work?",
-      "subheadline": "Book a free 30-minute discovery call and we'll identify your top three automation opportunities.",
-      "cta_text": "Book a Free Call",
+      "headline": "Rep Greenville on Every Run",
+      "subheadline": "Shop the latest GUTS collections or order custom gear for your club — built for runners who show up.",
+      "cta_text": "Get Your GUTS Gear",
       "cta_href": "/contact"
     },
     "stripe_payment": {
-      "label": "Become a Member",
+      "label": "Purchase GUTS Gear",
       "url": null,
       "variant": "primary"
     },
     "footer": {
-      "tagline": "Built for the businesses that run the world.",
-      "social_links": [
-        { "platform": "Twitter", "href": "https://twitter.com/apexdemo" },
-        { "platform": "LinkedIn", "href": "https://linkedin.com/company/apexdemo" },
-        { "platform": "GitHub", "href": "https://github.com/apexdemo" }
-      ]
+      "tagline": "Made in Greenville. Worn on every mile of it. #RUNGVL",
+      "social_links": []
     }
   }
 }
